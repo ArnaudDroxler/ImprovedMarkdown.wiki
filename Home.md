@@ -41,3 +41,5 @@ Si le temps le permet, nous pourrions aussi définir des mises en forme telles q
 | Couleur des paragraphes             |    à définir    |  
 | Couleur de fond                     |    à définir    |
 | Taille de la police des paragraphes |    à définir    |
+
+Et aussi une autre définitin des tableaux, à définir, si le temps le permet. 
