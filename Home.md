@@ -7,27 +7,27 @@ Le but du projet est de créer un langage semblable au markdown mais qui permet 
 Définir des mises en page : 
 
 | Fonctionnalité |     Balise      |
-| -------------  |  -------------  |
-| Gras           |                 |     
-| Italique       |      \          |
-| Retour à la ligne     |       |
-| Liste à puce non ordonnée     |  * (niveau 1) - **(Niveau 2) - *** (niveau 3) |
-| Liste à puce ordonnée     |  1) (niveau 1) - 1.1) (Niveau 2) - 1.1.1 (niveau 3) |
-| Liens         |       |
-| Référence     |       |
-| Lien          |       |
-| Fond fluo | Mark      |
-| Image|   |
-| Ligne de séparation     |   |
+| -------------             |  -------------  |
+| Gras                      |     **mot**     |     
+| Italique                  |      *mot*      |
+| Fond fluo                 | !mot!                                                |
+| Retour à la ligne         |  deux lignes vides consécutives dans le fichier      |
+| Liste à puce non ordonnée |  * niveau 1 - ** Niveau 2 - *** niveau 3             |
+| Liste à puce ordonnée     |  1. (niveau 1) - 1.1. (Niveau 2) - 1.1.1 (niveau 3)  |
+| Titre                     |  # (titre 1)  ## (titre2)  ###(titre3) ####(titre4)  |
+| Liens                     |  [texte_du_line](url)                                |
+| Référence (note de bas de page) |  le_mot_a_referencer{le texte de la référence} |
+| Image                     | ![texte_du_line](url)                                |
+| Ligne de séparation       | ___   (deux sous-tirets au moins sur une ligne sans autre texte) |
 
 Définir des variables en début de document
 
-| Fonctionnalité    |     Balise      |
-| -------------     |  -------------  |
-| Auteur            |                 |  
-| Date de création  |                 |  
-| Titre du document |                 |  
-| Date de dernière modification |                 |  
+| Fonctionnalité    |     Balise                  |
+| -------------     |  -------------              |
+| Auteur            |       $AUTH                 |  
+| Date de création  |       $DATE_CREATION        |  
+| Titre du document |       $TITLE                |  
+| Date de dernière modification |     $DATE_MODIF |  
 
 Et en plus de définir et d'utiliser les variables : 
 $variable=valeur
@@ -36,8 +36,8 @@ la valeur de ma variable est $variable
 
 Si le temps le permet, nous pourrions aussi définir des mises en forme telles que : 
 
-| Fonctionnalité                       |     Balise      |
+| Fonctionnalité                      |     Balise      |
 | -------------                       |  -------------  |
-| Couleur des paragraphes             |                 |  
-| Couleur de fond                     |                 |
-| Taille de la police des paragraphes |                 |
+| Couleur des paragraphes             |    à définir    |  
+| Couleur de fond                     |    à définir    |
+| Taille de la police des paragraphes |    à définir    |
