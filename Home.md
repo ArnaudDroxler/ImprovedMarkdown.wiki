@@ -6,9 +6,9 @@ Le but du projet est de créer un langage semblable au markdown mais qui permet 
 
 Définir des mises en page : 
 
-| Fonctionnalité |     Balise      |
-| -------------             |  -------------  |
-| Gras                      |     `**mot**`     |     
+| Fonctionnalité |     Balise      | Regex |
+| -------------             |  -------------  | --------- |
+| Gras                      |     `**mot**`     |     \*\*.*\*\* |
 | Italique                  |      `*mot*`      |
 | Fond fluo                 | `!mot!`                                                |
 | Retour à la ligne         |  `deux lignes vides consécutives dans le fichier`      |
