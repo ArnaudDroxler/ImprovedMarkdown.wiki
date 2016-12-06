@@ -8,9 +8,9 @@ Définir des mises en page :
 
 | Fonctionnalité |     Balise      | Regex |
 | -------------             |  -------------  | --------- |
-| Gras                      |     `**mot**`     |     \*\*.*\*\* |
-| Italique                  |      `*mot*`      |\*.*\*|
-| Fond fluo                 | `!mot!`                                                | !.*!
+| Gras                      |     `**mot**`     |     `\*\*.*\*\*` |
+| Italique                  |      `*mot*`      |`\*.*\*`|
+| Fond fluo                 | `!mot!`                                                | `!.*!`
 | Retour à la ligne         |  `deux lignes vides consécutives dans le fichier`      |
 | Liste à puce non ordonnée |  `* niveau 1 - ** Niveau 2 - *** niveau 3`             |
 | Liste à puce ordonnée     |  `1. (niveau 1) - 1.1. (Niveau 2) - 1.1.1 (niveau 3)`  |
