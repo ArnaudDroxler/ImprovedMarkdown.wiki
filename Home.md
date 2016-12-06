@@ -8,29 +8,29 @@ Définir des mises en page :
 
 | Fonctionnalité |     Balise      |
 | -------------             |  -------------  |
-| Gras                      |     **mot**     |     
-| Italique                  |      *mot*      |
-| Fond fluo                 | !mot!                                                |
-| Retour à la ligne         |  deux lignes vides consécutives dans le fichier      |
-| Liste à puce non ordonnée |  * niveau 1 - ** Niveau 2 - *** niveau 3             |
-| Liste à puce ordonnée     |  1. (niveau 1) - 1.1. (Niveau 2) - 1.1.1 (niveau 3)  |
-| Titre                     |  # (titre 1)  ## (titre2)  ###(titre3) ####(titre4)  |
-| Liens                     |  \[texte_du_line]\(url)                              |
-| Référence (note de bas de page) |  le_mot_a_referencer{le texte de la référence} |
-| Image                     | \![texte_du_line]\(url)                               |
-| Ligne de séparation       | ___   (deux sous-tirets au moins sur une ligne sans autre texte) |
+| Gras                      |     `**mot**`     |     
+| Italique                  |      `*mot*`      |
+| Fond fluo                 | `!mot!`                                                |
+| Retour à la ligne         |  `deux lignes vides consécutives dans le fichier`      |
+| Liste à puce non ordonnée |  `* niveau 1 - ** Niveau 2 - *** niveau 3`             |
+| Liste à puce ordonnée     |  `1. (niveau 1) - 1.1. (Niveau 2) - 1.1.1 (niveau 3)`  |
+| Titre                     |  `# (titre 1)  ## (titre2)  ###(titre3) ####(titre4)`  |
+| Liens                     |  `\[texte_du_line]\(url)`                              |
+| Référence (note de bas de page) |  `le_mot_a_referencer{le texte de la référence}` |
+| Image                     | `\![texte_du_line]\(url)`                               |
+| Ligne de séparation       | `___   (deux sous-tirets au moins sur une ligne sans autre texte)` |
 
 Définir des variables en début de document
 
 | Fonctionnalité    |     Balise                  |
 | -------------     |  -------------              |
-| Auteur            |       $AUTH                 |  
-| Date de création  |       $DATE_CREATION        |  
-| Titre du document |       $TITLE                |  
-| Date de dernière modification |     $DATE_MODIF |  
+| Auteur            |       `$AUTH`                 |  
+| Date de création  |       `$DATE_CREATION`        |  
+| Titre du document |       `$TITLE`                |  
+| Date de dernière modification |     `$DATE_MODIF` |  
 
 Et en plus de définir et d'utiliser les variables : 
-$variable=valeur
+`$variable=valeur`
 
 la valeur de ma variable est $variable
 
