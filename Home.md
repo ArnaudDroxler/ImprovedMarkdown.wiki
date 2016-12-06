@@ -32,7 +32,7 @@ Définir des variables en début de document
 Et en plus de définir et d'utiliser les variables : 
 `$variable=valeur`
 
-la valeur de ma variable est $variable
+`la valeur de ma variable est $variable`
 
 Si le temps le permet, nous pourrions aussi définir des mises en forme telles que : 
 
