@@ -4,6 +4,8 @@ Le but du projet est de créer un langage semblable au markdown mais qui permet 
 
 # Syntaxe du langage
 
+## Mise en page
+
 Définir des mises en page : 
 
 | Fonctionnalité |     Balise      | Regex |
@@ -20,6 +22,8 @@ Définir des mises en page :
 | Image                     | `\![texte_du_line]\(url)`                               |
 | Ligne de séparation       | `___   (deux sous-tirets au moins sur une ligne sans autre texte)` |
 
+## Variables
+
 Définir des variables en début de document
 
 | Fonctionnalité    |     Balise                  |
@@ -30,9 +34,10 @@ Définir des variables en début de document
 | Date de dernière modification |     `$DATE_MODIF` |  
 
 Et en plus de définir et d'utiliser les variables : 
-`$variable=valeur`
-
-`la valeur de ma variable est $variable`
+```
+$variable=valeur
+la valeur de ma variable est print(variable)
+```
 
 Si le temps le permet, nous pourrions aussi définir des mises en forme telles que : 
 
@@ -42,4 +47,19 @@ Si le temps le permet, nous pourrions aussi définir des mises en forme telles q
 | Couleur de fond                     |    à définir    |
 | Taille de la police des paragraphes |    à définir    |
 
-Et aussi une autre définitin des tableaux, à définir, si le temps le permet. 
+## Tableaux
+Définition du tableau : 
+
+```
+my_tab = createArray(nb_lines, nb_columns)
+my_tab[line,column] = Mon texte
+```
+
+Affichage du tableau
+
+`print(my_tab)`
+
+## Idées supplémentaires
+
+* Boucles for
+
