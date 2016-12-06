@@ -1,6 +1,6 @@
 # But du projet
 
-Le but du projet est de créer un langage semblable au markdown mais qui permet plus de fonctionnalités qui permet de générer du HTML.
+Le but du projet est de créer un langage semblable au markdown mais qui permet plus de fonctionnalités et qui permet de générer du HTML.
 
 # Syntaxe du langage
 
