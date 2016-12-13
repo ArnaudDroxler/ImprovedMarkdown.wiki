@@ -15,7 +15,7 @@ Définir des mises en page :
 | Fond fluo                 | `!mot!`                                                | `!.*!`|
 | Retour à la ligne         |  `deux lignes vides consécutives dans le fichier`      |
 | Liste à puce non ordonnée |  `* niveau 1 - ** Niveau 2 - *** niveau 3`             | `^[\*]+.*`|
-| Liste à puce ordonnée     |  `1. (niveau 1) - 1.1. (Niveau 2) - 1.1.1 (niveau 3)`  | ^[0-9]+\.?.+ |
+| Liste à puce ordonnée     |  `1. (niveau 1) - 1.1. (Niveau 2) - 1.1.1 (niveau 3)`  | `^[0-9]+\.?.+` |
 | Titre                     |  `# (titre 1)  ## (titre2)  ###(titre3) ####(titre4)`  |
 | Liens                     |  `\[texte_du_line]\(url)`                              |
 | Référence (note de bas de page) |  `le_mot_a_referencer{le texte de la référence}` |
