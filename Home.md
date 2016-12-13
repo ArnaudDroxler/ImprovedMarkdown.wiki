@@ -51,8 +51,8 @@ Si le temps le permet, nous pourrions aussi définir des mises en forme telles q
 Définition du tableau : 
 
 ```
-my_tab = createArray(nb_lines, nb_columns)
-my_tab[line,column] = Mon texte
+$my_tab = createArray(nb_lines, nb_columns)
+$my_tab[line,column] = Mon texte
 ```
 
 Affichage du tableau
