@@ -20,7 +20,7 @@ Définir des mises en page :
 | Liens                     |  `[texte_du_line](url)`                              | `\[.*\]\({1}.*\){1}`|
 | Référence (note de bas de page) |  `le_mot_a_referencer{le texte de la référence}` | `\w*\{{1}.*\}{1}` |
 | Image                     | `![texte_du_line](url)`                              | `!{1}\[{1}.*\]{1}\({1}.*\){1}` |
-| Ligne de séparation       | `___   (deux sous-tirets au moins sur une ligne sans autre texte)` | `__{2,}\s{0,}\n` |
+| Ligne de séparation       | `___   (deux sous-tirets au moins sur une ligne sans autre texte)` | `_{2,}\s{0,}$` |
 
 ## Variables
 
