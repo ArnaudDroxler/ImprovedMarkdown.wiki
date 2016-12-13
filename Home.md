@@ -19,7 +19,7 @@ Définir des mises en page :
 | Titre                     |  `# (titre 1)  ## (titre2)  ###(titre3) ####(titre4)`  | N1:`^#{1}\s{1}.+` N2:`^#{2}\s{1}.+`|
 | Liens                     |  `\[texte_du_line]\(url)`                              | `\\\[.*\]\\\({1}.*\){1}`|
 | Référence (note de bas de page) |  `le_mot_a_referencer{le texte de la référence}` | `.*\{{1}.*\}{1}` |
-| Image                     | `\![texte_du_line]\(url)`                               |
+| Image                     | `\![texte_du_line]\(url)`                              | `\\!{1}\[{1}.*\]{1}\\\({1}.*\){1}` |
 | Ligne de séparation       | `___   (deux sous-tirets au moins sur une ligne sans autre texte)` |
 
 ## Variables
