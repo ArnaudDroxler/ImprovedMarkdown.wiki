@@ -13,7 +13,7 @@ Définir des mises en page :
 | Gras                      |     `**mot**`     |     `\*\*.*\*\*` |
 | Italique                  |      `*mot*`      |`\*.*\*`|
 | Fond fluo                 | `!mot!`                                                | `!.*!`|
-| Retour à la ligne         |  `deux lignes vides consécutives dans le fichier`      | `^(\n){2}` |
+| Changement de paragraphe  |  `deux lignes vides consécutives dans le fichier`      | `^(\n){2}` |
 | Liste à puce non ordonnée |  `* niveau 1 - ** Niveau 2 - *** niveau 3`             | `^[\*]+.*`|
 | Liste à puce ordonnée     |  `1. (niveau 1) - 1.1. (Niveau 2) - 1.1.1 (niveau 3)`  | N1 : `^[0-9]+\.{1}\s{1}.+` N2: `^[0-9]+\.{1}[0-9]+\s{1}.+` N3: `^[0-9]+\.{1}[0-9]+\.{1}[0-9]+\s{1}.+` |
 | Titre                     |  `# (titre 1)  ## (titre2)  ###(titre3) ####(titre4)`  | N1:`^#{1}\s{1}.+` N2:`^#{2}\s{1}.+`|
